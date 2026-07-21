@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+statsmodels
+prophet
+psycopg2-binary
+sqlalchemy
+openpyxl
