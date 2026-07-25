@@ -432,9 +432,9 @@ Open the Power BI file and refresh the data model.
 
 📧 Email: sairajkandekar04@gmail.com
 
-🔗 LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN
+🔗 LinkedIn: http://www.linkedin.com/in/sairaj-kandekar/
 
-💻 GitHub: https://github.com/YOUR-GITHUB
+💻 GitHub: https://github.com/sairaj0407/
 
 ---
 
