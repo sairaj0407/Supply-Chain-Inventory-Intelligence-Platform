@@ -1,0 +1,21 @@
+warehouse_name,city,state,capacity,current_utilization,manager_name
+Mumbai Central Warehouse,Mumbai,Maharashtra,8648,56.0,Manager 18
+Pune Distribution Center,Pune,Maharashtra,13024,63.93,Manager 48
+Delhi Logistics Hub,New Delhi,Delhi,8358,82.07,Manager 35
+Bengaluru Warehouse,Bengaluru,Karnataka,7848,78.62,Manager 3
+Hyderabad Fulfillment Center,Hyderabad,Telangana,5976,58.75,Manager 15
+Chennai Warehouse,Chennai,Tamil Nadu,21559,79.08,Manager 36
+Kolkata Distribution Hub,Kolkata,West Bengal,11515,83.64,Manager 45
+Ahmedabad Warehouse,Ahmedabad,Gujarat,22856,71.78,Manager 29
+Jaipur Warehouse,Jaipur,Rajasthan,24309,66.13,Manager 1
+Lucknow Distribution Center,Lucknow,Uttar Pradesh,10231,82.93,Manager 22
+Nagpur Logistics Hub,Nagpur,Maharashtra,14105,61.22,Manager 49
+Indore Warehouse,Indore,Madhya Pradesh,16029,59.09,Manager 25
+Bhopal Warehouse,Bhopal,Madhya Pradesh,8169,69.36,Manager 23
+Kochi Fulfillment Center,Kochi,Kerala,24782,65.58,Manager 3
+Bhubaneswar Warehouse,Bhubaneswar,Odisha,20054,76.45,Manager 25
+Patna Distribution Center,Patna,Bihar,7582,77.08,Manager 41
+Guwahati Warehouse,Guwahati,Assam,16850,78.09,Manager 46
+Surat Warehouse,Surat,Gujarat,7279,56.83,Manager 15
+Visakhapatnam Logistics Hub,Visakhapatnam,Andhra Pradesh,14482,94.41,Manager 15
+Chandigarh Warehouse,Chandigarh,Chandigarh,8309,70.21,Manager 30

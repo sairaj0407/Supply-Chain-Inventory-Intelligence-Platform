@@ -1,5 +1,57 @@
+# ===========================
+# Python
+# ===========================
+
 __pycache__/
-*.pyc
-.vscode/
-*.pbix.local
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Distribution
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Cache
+.cache/
+
+# Environment Variables
 .env
+
+# ===========================
+# VS Code
+# ===========================
+
+.vscode/
+
+# ===========================
+# OS Files
+# ===========================
+
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Logs
+# ===========================
+
+*.log
+
+# ===========================
+# PostgreSQL
+# ===========================
+
+*.backup
+
+# ===========================
+# Power BI Temp Files
+# ===========================
+
+*.tmp

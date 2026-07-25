@@ -1,0 +1,16 @@
+{
+    "name": "Enterprise Green",
+    "dataColors": [
+        "#007A53",
+        "#009E73",
+        "#33B58C",
+        "#66CDAA",
+        "#99DFC6",
+        "#C7F0E2",
+        "#5E8B7E",
+        "#2E5E4E"
+    ],
+    "background": "#F6F9F7",
+    "foreground": "#233238",
+    "tableAccent": "#007A53"
+}
