@@ -1,4 +1,4 @@
-# 🚚 Supply Chain & Inventory Intelligence Platform
+#  Supply Chain & Inventory Intelligence Platform
 
 
 ---
