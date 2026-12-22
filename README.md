@@ -1,18 +1,9 @@
 # 🚚 Supply Chain & Inventory Intelligence Platform
 
-<p align="center">
-
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-336791?logo=postgresql)
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi)
-![SQL](https://img.shields.io/badge/SQL-Analytics-green)
-![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
-
-</p>
 
 ---
 
-# 📌 Project Overview
+#  Project Overview
 
 The **Supply Chain & Inventory Intelligence Platform** is an end-to-end Data Analytics project designed to simulate a real-world enterprise supply chain solution.
 
@@ -24,7 +15,7 @@ This project demonstrates practical business intelligence techniques commonly us
 
 ---
 
-# 🎯 Business Objectives
+#  Business Objectives
 
 - Optimize inventory levels
 - Reduce stock-outs and overstock situations
@@ -37,7 +28,7 @@ This project demonstrates practical business intelligence techniques commonly us
 
 ---
 
-# 🛠 Tech Stack
+#  Tech Stack
 
 ## Database
 - PostgreSQL
@@ -66,7 +57,7 @@ This project demonstrates practical business intelligence techniques commonly us
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```
 SUPPLY-CHAIN-INVENTORY-INTELLIGENCE
@@ -118,7 +109,7 @@ SUPPLY-CHAIN-INVENTORY-INTELLIGENCE
 
 ---
 
-# 🗄 Database Schema
+#  Database Schema
 
 The PostgreSQL database consists of the following business entities:
 
@@ -137,13 +128,13 @@ The database follows a **relational schema** with primary and foreign key relati
 
 ---
 
-# 📊 Power BI Dashboards
+#  Power BI Dashboards
 
 The project includes **7 fully interactive dashboards**.
 
 ---
 
-## 1️⃣ Executive Dashboard
+## 1️) Executive Dashboard
 
 ### Features
 
@@ -159,7 +150,7 @@ The project includes **7 fully interactive dashboards**.
 
 ---
 
-## 2️⃣ Inventory Dashboard
+## 2️) Inventory Dashboard
 
 ### Features
 
@@ -175,7 +166,7 @@ The project includes **7 fully interactive dashboards**.
 
 ---
 
-## 3️⃣ Warehouse Dashboard
+## 3️) Warehouse Dashboard
 
 ### Features
 
@@ -190,7 +181,7 @@ The project includes **7 fully interactive dashboards**.
 
 ---
 
-## 4️⃣ Supplier Dashboard
+## 4️) Supplier Dashboard
 
 ### Features
 
@@ -205,7 +196,7 @@ The project includes **7 fully interactive dashboards**.
 
 ---
 
-## 5️⃣ Logistics Dashboard
+## 5️) Logistics Dashboard
 
 ### Features
 
@@ -220,7 +211,7 @@ The project includes **7 fully interactive dashboards**.
 
 ---
 
-## 6️⃣ Demand Forecast Dashboard
+## 6️) Demand Forecast Dashboard
 
 ### Features
 
@@ -235,7 +226,7 @@ The project includes **7 fully interactive dashboards**.
 
 ---
 
-## 7️⃣ Customer Analytics Dashboard
+## 7️) Customer Analytics Dashboard
 
 ### Features
 
@@ -250,7 +241,7 @@ The project includes **7 fully interactive dashboards**.
 
 ---
 
-# 📈 Business KPIs
+#  Business KPIs
 
 The project analyzes multiple business KPIs including:
 
@@ -272,7 +263,7 @@ The project analyzes multiple business KPIs including:
 
 ---
 
-# 🐍 Python Modules
+#  Python Modules
 
 The Python workflow includes:
 
@@ -299,7 +290,7 @@ The Python workflow includes:
 
 ---
 
-# 🗃 SQL Analysis
+#  SQL Analysis
 
 The project includes SQL scripts covering:
 
@@ -317,7 +308,7 @@ The SQL implementation demonstrates joins, aggregations, subqueries, CTEs, windo
 
 ---
 
-# 📁 Documentation
+#  Documentation
 
 The project includes:
 
@@ -328,7 +319,7 @@ The project includes:
 
 ---
 
-# 🚀 Skills Demonstrated
+#  Skills Demonstrated
 
 ### SQL
 - Complex Joins
@@ -363,7 +354,7 @@ The project includes:
 
 ---
 
-# 📊 Project Highlights
+#  Project Highlights
 
 ✅ End-to-End Data Analytics Project
 
@@ -387,7 +378,7 @@ The project includes:
 
 ---
 
-# ⚙ Installation
+#  Installation
 
 Clone the repository
 
@@ -413,7 +404,7 @@ Open the Power BI file and refresh the data model.
 
 ---
 
-# 📌 Future Enhancements
+#  Future Enhancements
 
 - Real-time inventory monitoring
 - API integration
@@ -424,7 +415,7 @@ Open the Power BI file and refresh the data model.
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 ## Sairaj Kandekar
 
@@ -438,4 +429,4 @@ Open the Power BI file and refresh the data model.
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a Star!
+##  If you found this project useful, consider giving it a Star!
